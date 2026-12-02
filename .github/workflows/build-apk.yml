@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - 'jornada-do-saber.zip'
-      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 
 permissions:
